@@ -1,0 +1,2 @@
+Just press the green code button up top and press "download zip".
+These prompts are how I learned the majority of all the material. But one thing you should know, the real test is WAYY harder than these prompts. They were based off of the pre assessment, and that pre assessment is no where near as hard as the real test. So if you use these, you might want to tell it to up the difficulty. But these are good for learning the base concepts at least. 
