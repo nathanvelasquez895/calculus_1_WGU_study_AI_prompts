@@ -1,0 +1,560 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  CALCULUS PRACTICE PROMPTS — COPILOT EDITION
+  SECTIONS 5 & 6: INTEGRALS AND DIFFERENTIAL EQUATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 HOW TO USE
+
+  1. Copy any prompt block below and paste it into a new Copilot chat.
+     Always include the title line (e.g. "G1 — Graph Matching...") —
+     this lets Copilot log exactly which sections you miss.
+
+  2. Answer the question, discuss it, ask follow-ups — all in the same chat.
+
+  3. For another question of the same type, paste the full block again
+     (title + prompt + rules). Do NOT just say "give me another question" —
+     Copilot will skip verification and errors increase significantly.
+     Saying "make sure you verify first" has also worked, but is less tested.
+     Pasting the full block every time is the most reliable method.
+
+  4. For a different topic, just paste that topic's block into the same chat.
+
+  💡 OPTIONAL — Score Tracking
+     At any point, ask Copilot to keep a running score and a running log
+     of every section title you missed throughout your session.
+
+  🔍 THE VERIFICATION BOX
+     Before every question, Copilot runs a hidden "Verifying answer key"
+     step. This is where it solves the problem and checks its own work
+     before showing you anything. After you answer, you can open that box
+     to see the exact steps — great for understanding where you went wrong.
+     If verification fails, you'll see a warning instead of a question.
+
+  ⚠️  COMPATIBILITY NOTE
+     These prompts have been tested on other AI platforms with mixed results.
+     Copilot is strongly recommended — other AIs often can't display the
+     verification steps, so if an error does occur, you won't be able to
+     see exactly where it happened.
+
+📝 ABOUT [GAP] QUESTIONS
+     These prompts were based off a Calc 1 pre-assessment. An AI then
+     identified topics likely to appear on the final that weren't covered
+     in the assessment — those are labelled [GAP] throughout.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I1 — Definite Integral via U-Substitution with Trig
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE definite integral question where u-substitution on a trig function is required — the answer stays in trig form (e.g., 3cos(5)−3cos(7)). Match this difficulty:
+
+EXAMPLE:
+What is ∫₀⁶ sin(x/3+5) dx?
+A) 3cos(5)−3cos(7)   B) 3cos(7)−3cos(5)   C) cos(5)−cos(7)   D) cos(7)−cos(5)
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I2 — Integrate Velocity to Find Position (Applied IC)
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: integrate a rate function with an initial condition to find the quantity function. Match this difficulty:
+
+EXAMPLE:
+An object has velocity v(t) = −9.8t+98 and initial height 10 m. What is the height function?
+A) 4.9t²+98t−10   B) −4.9t²+98t−10   C) 4.9t²+98t+10   D) −4.9t²+98t+10
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I3a — Left-Hand Riemann Sum from Graph
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: estimate area under a curve using a left-hand Riemann sum — provide explicit function values at every required left endpoint. Match this difficulty:
+
+EXAMPLE:
+f(0)=0, f(1)=1, f(2)=4, f(3)=9. Estimate area from x=0 to x=4 using left-hand sum, n=4.
+A) 14   B) 30   C) 21   D) 21.3
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I3b — Right-Hand Riemann Sum from Formula, Clean Answer
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: estimate a definite integral using a right-hand Riemann sum with n = 3 or 4 and Δx = 1 — answer is a clean integer. Match this difficulty:
+
+EXAMPLE:
+Estimate ∫₁⁴ (x−1)² dx using right-hand sum with n=3.
+A) 9   B) 11.5   C) 14   D) 16.5
+Answer: C
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I3c — Right-Hand Riemann Sum, Decimal Answer
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: estimate area under a function like 1/x using a right-hand Riemann sum — round to the nearest hundredth. Match this difficulty:
+
+EXAMPLE:
+f(x) = 1/x from x=1 to x=5 using right-hand method with 4 intervals. Round to nearest hundredth.
+A) 1.24   B) 1.28   C) 1.32   D) 1.36
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I4 — Riemann Sum Limit Recognized as Definite Integral
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: identify which definite integral matches a given limit of a Riemann sum. Match this difficulty:
+
+EXAMPLE:
+lim(n→∞) Σ xᵢ·e^(−xᵢ)·Δx on [0,2] equals which integral?
+A) −∫₀² e^(−x) dx   B) ∫₀² e^(−x) dx   C) −(1/2)∫₀² x²e^(−x) dx   D) ∫₀² xe^(−x) dx
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I5a — FTC Part 1: Simple Integrand
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE FTC Part 1 question: f(x) = ∫ₐˣ g(t) dt — find f′(x) by replacing t with x. Match this difficulty:
+
+EXAMPLE:
+f(x) = ∫₂ˣ cos(t−2) dt. What is f′(x)?
+A) cos(x−2)   B) 0   C) cos(x−2)−1   D) −sin(x−2)
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I5b — FTC Part 1: Compound Integrand
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE FTC Part 1 question with a multi-term integrand (e.g., 5/t + cos(t)) — replace each t with x. Match this difficulty:
+
+EXAMPLE:
+f(x) = ∫₄ˣ (5/t+cos(t)) dt. What is df/dx?
+A) 5/x+cos(x)   B) 5ln(t)+sin(t)   C) 5/t+cos(t)   D) 5ln(x)+sin(x)
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I6 — Area Between Two Curves (Setup Only)
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: find the definite integral that represents the area between two curves — setup only, do not evaluate. Match this difficulty:
+
+EXAMPLE:
+What integral gives the area between f(x)=2−x² and g(x)=x−4?
+A) ∫₋₃²(−x²−x+6)dx   B) ∫₋₃²(−x²−x−6)dx   C) ∫₀⁵(−x²−x+6)dx   D) ∫₋₃²(−x²−x+6)²dx
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Solve for the intersection points first, then build the answer choices around the real solution — never guess the bounds in advance. Prefer curve pairs that give integer intersection points, but if the intersections are not integers, that is fine — generate the answer choices from the verified bounds rather than forcing the bounds to match preset choices. The correct answer must always reflect the actual intersection points found in the solution.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I7a — U-Substitution: Trig with Polynomial Inside
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question: ∫ x·trig(x²+c) dx where x is part of du. Match this difficulty:
+
+EXAMPLE:
+∫ x·sin(x²+4) dx
+A) −cos(x²+4)+C   B) −cos(x²+4)/2+C   C) cos(x²+4)/2+C   D) cos(x²+4)+C
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I7b — U-Substitution: ln(x)/x Type
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question where u = ln(x) (since du = dx/x). Match this difficulty:
+
+EXAMPLE:
+∫ (ln x)/x dx
+A) ln x+C   B) (1/2)(ln x)²+C   C) 1/x²+C   D) (1/2)(ln x/x)²+C
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I8a — Integration by Parts: Polynomial × e^(kx)
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE integration by parts question: ∫ xⁿ·e^(kx) dx where k ≠ 1. Match this difficulty:
+
+EXAMPLE:
+∫ xe^(2x) dx
+A) (x/2)e^(2x)−(1/4)e^(2x)+C   B) (x²/4)e^(2x)+C   C) (1/2)x²e^(x²)+C   D) (x/2)e^(2x)+(1/4)e^(2x)+C
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I8b — Integration by Parts: Polynomial × Trig
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE integration by parts question: ∫ polynomial·trig(x) dx. Match this difficulty:
+
+EXAMPLE:
+∫ 2x·sin(x) dx
+A) −2x·cos(x)+2sin(x)+C   B) −2sin(x)+2x·cos(x)+C   C) 2sin(x)+2x·cos(x)+C   D) 2x·cos(x)+2x·sin(x)+C
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9a — U-Substitution: Fractional Coefficient
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question where the inner function contains a fractional coefficient of x. Match this difficulty:
+EXAMPLE:
+∫ sin(x/3 + 5) dx
+A) −cos(x/3+5)+C   B) −3cos(x/3+5)+C   C) −(1/3)cos(x/3+5)+C   D) 3sin(x/3+5)+C
+Answer: B
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9b — U-Substitution: Integer Coefficient
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question where the inner function contains an integer coefficient of x. Match this difficulty:
+EXAMPLE:
+∫ cos(4x−1) dx
+A) (1/4)sin(4x−1)+C   B) 4sin(4x−1)+C   C) sin(4x−1)+C   D) −(1/4)sin(4x−1)+C
+Answer: A
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9c — U-Substitution: Negative Coefficient
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question where the inner function has a negative derivative. Match this difficulty:
+EXAMPLE:
+∫ sin(5−x) dx
+A) cos(5−x)+C   B) −cos(5−x)+C   C) sin(5−x)+C   D) −sin(5−x)+C
+Answer: A
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9d — U-Substitution: Fractional Negative Coefficient
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question where the inner function contains a negative fractional coefficient. Match this difficulty:
+EXAMPLE:
+∫ sin(5−x/3) dx
+A) 3cos(5−x/3)+C   B) cos(5−x/3)+C   C) −3cos(5−x/3)+C   D) −(1/3)cos(5−x/3)+C
+Answer: A
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9e — U-Substitution: Hidden Coefficient in a Fraction
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE u-substitution question where the coefficient must be obtained by differentiating the entire inner expression. Match this difficulty:
+EXAMPLE:
+∫ cos((5x−1)/2) dx
+A) (2/5)sin((5x−1)/2)+C   B) 2sin((5x−1)/2)+C   C) (1/5)sin((5x−1)/2)+C   D) (5/2)sin((5x−1)/2)+C
+Answer: A
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9f — U-Substitution: Definite Integral Coefficient Trap
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE definite integral where the primary challenge is remembering the coefficient generated by u-substitution. Match this difficulty:
+EXAMPLE:
+∫₀² e^(x/10) dx
+A) e^(1/5)−1   B) 10(e^(1/5)−1)   C) (1/10)(e^(1/5)−1)   D) 10e^(1/5)−1
+Answer: B
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9g — U-Substitution: Logarithmic Coefficient Trap
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE logarithmic integral requiring compensation for the derivative of the denominator. Match this difficulty:
+EXAMPLE:
+∫ 1/(7x−2) dx
+A) ln|7x−2|+C   B) (1/7)ln|7x−2|+C   C) 7ln|7x−2|+C   D) −(1/7)ln|7x−2|+C
+Answer: B
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I9h — U-Substitution: Inverse Trig Coefficient Trap
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE inverse trigonometric integral requiring a coefficient adjustment. Match this difficulty:
+EXAMPLE:
+∫ 1/(1+(4x)^2) dx
+A) arctan(4x)+C   B) (1/4)arctan(4x)+C   C) 4arctan(4x)+C   D) −(1/4)arctan(4x)+C
+Answer: B
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I-Gap1 — FTC Part 2: Evaluate a Definite Integral
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: evaluate a definite integral by finding F(x) then computing F(b)−F(a). Match this difficulty:
+
+EXAMPLE:
+Evaluate ∫₁³ (3x²+2x) dx
+A) 30   B) 36   C) 32   D) 34
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I-Gap2 — Properties of Definite Integrals
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: given known integral values, find a related integral using properties (additivity, reversal of bounds, scalar multiple). Match this difficulty:
+
+EXAMPLE:
+∫₁⁵ f(x)dx = 8 and ∫₃⁵ f(x)dx = 3. What is ∫₁³ f(x)dx?
+A) 11   B) 5   C) −5   D) 24
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: additivity, reversal (∫ₐᵇ = −∫ᵦₐ), scalar multiple, or combination
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I-Gap3 — U-Substitution on Definite Integral, Change Bounds
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: evaluate a definite integral using u-substitution with explicit bound conversion — the result is a clean number. Match this difficulty:
+
+EXAMPLE:
+∫₀² x·e^(x²) dx
+A) (e⁴−1)/2   B) e⁴−1   C) (e⁴+1)/2   D) e²−1
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I-Gap4 — Average Value of a Function
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: find the average value of f(x) on [a,b] using f_avg = 1/(b−a)·∫ₐᵇ f(x) dx. Match this difficulty:
+
+EXAMPLE:
+What is the average value of f(x) = x² on [0,3]?
+A) 1   B) 3   C) 9   D) 27
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  I-Gap5 — Trig Integration Using Identities
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: integrate a squared trig function (sin², cos², tan²) by applying an identity first. Match this difficulty:
+
+EXAMPLE:
+∫ sin²(x) dx
+A) −(1/2)cos²(x)+C   B) x/2−sin(2x)/4+C   C) −(1/4)sin(2x)+C   D) x−sin(x)cos(x)+C
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: sin²(x), cos²(x), tan²(x)=sec²(x)−1, or sin(x)cos(x)
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE1 — Direct Integration ODE
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE ODE question: dy/dx = f(x) where f is a function of x only — integrate both sides and apply IC. Match this difficulty:
+
+EXAMPLE:
+dy/dx = 6x+6, y(0) = 2. What is y?
+A) y=3x²+6x+2   B) y=6x²+6x+2   C) y=3x²+2   D) y=3x²+6x
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE2 — First-Order Linear ODE with Integrating Factor
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE first-order linear ODE question: dy/dx + P(x)y = Q(x) with an IC — solve using integrating factor μ = e^(∫P dx). Match this difficulty:
+
+EXAMPLE:
+dy/dx + xy = x, y(0) = −6. What is y?
+A) y=1+7e^(−x²/2)   B) y=1−7e^(−x²/2)   C) y=1−7e^(x²/2)   D) y=1+7e^(x²/2)
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE3 — First-Order ODE Verification (y′ = −y)
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: which of four functions satisfies a given first-order ODE — verify by differentiating each. Match this difficulty:
+
+EXAMPLE:
+Which is a solution to y′ = −y?
+A) y=−sin(x)   B) y=sin(x)   C) y=cos(x)   D) y=e^(−x)
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE4 — Second-Order ODE Verification (y″ = −y)
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE question: which of four functions satisfies a given second-order ODE — verify by differentiating twice. Match this difficulty:
+
+EXAMPLE:
+Which function satisfies y″ = −y?
+A) y=sin(x)+cos(x)   B) y=eˣ   C) y=e^(−x)   D) y=1/x
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE-Gap1 — Separation of Variables
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE separable ODE question: dy/dx = f(x)·g(y) — separate, integrate both sides, apply IC. Match this difficulty:
+
+EXAMPLE:
+dy/dx = xy, y(0) = 3. What is y?
+A) y=3e^(x²/2)   B) y=3e^(x²)   C) y=e^(x²/2)+2   D) y=3x²+3
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE-Gap2 — Exponential Growth and Decay
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE applied exponential growth/decay question using y = Ce^(kt) — find k, the amount at time t, or the time to reach a target. Match this difficulty:
+
+EXAMPLE:
+A substance halves every 10 years. What is the decay constant k? (Use y = Ce^(kt), k < 0.)
+A) k=−ln(2)/10   B) k=ln(2)/10   C) k=−10/ln(2)   D) k=−1/10
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: find k, find amount at time t, or find time for given amount
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  ODE-Gap3 — Slope Fields / Direction Fields
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE slope field question: given a description of a slope field, identify which ODE matches it — or vice versa. Match this difficulty:
+
+EXAMPLE:
+A slope field shows horizontal slopes along the x-axis, positive slopes above it increasing with distance, negative slopes below. Which ODE matches?
+A) dy/dx=x   B) dy/dx=y   C) dy/dx=−y   D) dy/dx=x+y
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: sometimes identify ODE from described slope field, sometimes identify slope field behavior from ODE
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+

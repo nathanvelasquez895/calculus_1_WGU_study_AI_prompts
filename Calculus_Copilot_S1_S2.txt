@@ -1,0 +1,396 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  CALCULUS PRACTICE PROMPTS — COPILOT EDITION
+  SECTIONS 1 & 2: GRAPH INTERPRETATION AND LIMITS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 HOW TO USE
+
+  1. Copy any prompt block below and paste it into a new Copilot chat.
+     Always include the title line (e.g. "G1 — Graph Matching...") —
+     this lets Copilot log exactly which sections you miss.
+
+  2. Answer the question, discuss it, ask follow-ups — all in the same chat.
+
+  3. For another question of the same type, paste the full block again
+     (title + prompt + rules). Do NOT just say "give me another question" —
+     Copilot will skip verification and errors increase significantly.
+     Saying "make sure you verify first" has also worked, but is less tested.
+     Pasting the full block every time is the most reliable method.
+
+  4. For a different topic, just paste that topic's block into the same chat.
+
+  💡 OPTIONAL — Score Tracking
+     At any point, ask Copilot to keep a running score and a running log
+     of every section title you missed throughout your session.
+
+  🔍 THE VERIFICATION BOX
+     Before every question, Copilot runs a hidden "Verifying answer key"
+     step. This is where it solves the problem and checks its own work
+     before showing you anything. After you answer, you can open that box
+     to see the exact steps — great for understanding where you went wrong.
+     If verification fails, you'll see a warning instead of a question.
+
+  ⚠️  COMPATIBILITY NOTE
+     These prompts have been tested on other AI platforms with mixed results.
+     Copilot is strongly recommended — other AIs often can't display the
+     verification steps, so if an error does occur, you won't be able to
+     see exactly where it happened.
+
+📝 ABOUT [GAP] QUESTIONS
+     These prompts were based off a Calc 1 pre-assessment. An AI then
+     identified topics likely to appear on the final that weren't covered
+     in the assessment — those are labelled [GAP] throughout.
+
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  G1 — Graph Matching: Multiple f′/f″ Conditions
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question giving 4–5 simultaneous conditions about f′(x) and f″(x) (signs, zeros, inflection points) and asking which written curve description matches all of them. Match this difficulty:
+
+EXAMPLE:
+Which graph description fits if f′(x) > 0 for x < −1, f′(−1) = 0, f′(x) < 0 for x > −1, f″(x) < 0 for −2 < x < 0, and f″(x) > 0 elsewhere?
+A) Increases to a peak at x = −1, concave down between x = −2 and x = 0, concave up outside, inflection points at x = −2 and x = 0
+B) Decreases to a valley at x = −1, concave up everywhere
+C) Increases everywhere with one inflection point at x = −1
+D) Peaks at x = 0, concave down for all x
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- 4 choices, exactly one correct; wrong choices each violate one or two stated conditions
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then check each choice against every stated condition marking ✓ or ✗ — confirm exactly one satisfies all conditions, every other fails at least one, and all four are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  G2 — Graph Matching: Two Sign Conditions Only
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question giving exactly two conditions (one on f′, one on f″) over an interval and asking which curve description matches. Match this difficulty:
+
+EXAMPLE:
+Which could be a graph of f(x) given f′(x) > 0 and f″(x) > 0 on [0, 2]?
+A) Increasing and concave up on [0, 2]
+B) Increasing and concave down on [0, 2]
+C) Decreasing and concave up on [0, 2]
+D) Decreasing and concave down on [0, 2]
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- 4 choices; wrong choices each get one condition right and one wrong
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then check each choice against every stated condition marking ✓ or ✗ — confirm exactly one satisfies all conditions, every other fails at least one, and all four are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  G3 — [GAP] Identify f′(x) Behavior from f(x) Description
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question describing f(x)'s behavior (where it increases, decreases, has peaks/valleys) and asking which description matches f′(x). Match this difficulty:
+
+EXAMPLE:
+f(x) is increasing on (−∞, 2), has a local max at x = 2, decreasing on (2, ∞). Which best describes f′(x)?
+A) f′(x) > 0 for all x, f′(2) undefined
+B) f′(x) > 0 for x < 2, f′(2) = 0, f′(x) < 0 for x > 2
+C) f′(x) < 0 for x < 2, f′(2) = 0, f′(x) > 0 for x > 2
+D) f′(x) = 0 for all x < 2, f′(x) < 0 for x > 2
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong answers should flip signs, misplace the zero, or describe a different function
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then check each choice against every stated condition marking ✓ or ✗ — confirm exactly one satisfies all conditions, every other fails at least one, and all four are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  G4 — [GAP] Non-Differentiability from Graph Description
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question describing a graph with a corner, cusp, vertical tangent, or jump discontinuity and asking which differentiability statement is correct. Match this difficulty:
+
+EXAMPLE:
+The graph of f(x) has a sharp corner at x = 3 where the left slope is 2 and right slope is −1. Which is true?
+A) f is differentiable at x = 3 because f is continuous there
+B) f is not differentiable at x = 3 because f is not continuous there
+C) f is not differentiable at x = 3 because the one-sided derivatives are unequal
+D) f is differentiable at x = 3 because lim f(x) exists as x → 3
+Answer: C
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices should exploit the "continuous = differentiable" misconception
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then check each choice against every stated condition marking ✓ or ✗ — confirm exactly one satisfies all conditions, every other fails at least one, and all four are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L1 — Compound Fraction Limit
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question where a compound fraction creates a 0/0 form requiring a common denominator then cancellation. Match this difficulty:
+
+EXAMPLE:
+lim as x→0 of [(1/(5+x) − 1/5) / x]
+A) −1/25   B) 1/5   C) 0   D) The limit does not exist
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: plug in without simplifying, sign error, stopped too early
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L2 — Radical Limit / Direct Substitution Trap
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question where the numerator has a square root but the denominator is NOT zero at the limit point — direct substitution works, no rationalization needed. Match this difficulty:
+
+EXAMPLE:
+lim as x→7 of [(√(x+9) − 4) / (x − 4)]
+A) −1   B) 0   C) 3   D) The limit does not exist
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- The trap is unnecessary rationalization; the answer should simply be 0 or another clean value from substitution
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L3 — One-Sided Limit → ±∞, Non-Canceling Factor
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice one-sided limit question where the denominator has a zero that does NOT cancel — requiring sign analysis to determine +∞ or −∞. Match this difficulty:
+
+EXAMPLE:
+lim as x→−3⁻ of [(x²+14x+45) / (x+3)]
+A) −∞   B) 18   C) +∞   D) The limit does not exist
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: +∞ (wrong sign), numerator value, 0, DNE
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L4 — One-Sided Limit → ±∞, Simple Rational
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice one-sided limit question where the numerator approaches a nonzero constant and the denominator approaches 0 from one side — determine +∞ or −∞ by sign. Match this difficulty:
+
+EXAMPLE:
+lim as x→1⁺ of [(x+10) / (1−x)]
+A) −∞   B) 0   C) +∞   D) The limit does not exist
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: opposite infinity, 0, numerator value, DNE
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L5 — Continuity Implies Limit Equals Function Value
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice conceptual question: given that f is continuous at x = a with f(a) = k, which limit statement must be true? Match this difficulty:
+
+EXAMPLE:
+What is true if f(x) is continuous at x = 4 and f(4) = 3?
+A) lim f(x) = 4 as x→3   B) lim f(x) = 3 as x→4   C) lim f(3) = x as x→4   D) lim f(x) = 3 as x→3
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: correct value but wrong point, limit point used as value, nearby point
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L6 — Limit Laws with Two Continuous Functions
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question: two functions are continuous at a point with known values — find the limit of an algebraic combination. Match this difficulty:
+
+EXAMPLE:
+f and g are continuous at x = 3, f(3) = −2, g(3) = 4. What is lim [f(x)/g(x)] as x→3?
+A) −2   B) −1/2   C) 1/2   D) 2
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary the operation: product, quotient, sum, or [f(x)]²
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L7 — Limit Read from a Graph Description
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question describing a graph in words and asking for the limit at a specific point. Match this difficulty:
+
+EXAMPLE:
+The graph of y = f(x) is a smooth U-shape. At x = 2 the graph is at the bottom of the U and continues symmetrically upward. What is lim f(x) as x→2?
+A) 1   B) 2   C) 3   D) 4
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: sometimes a removable hole (limit exists, f(a) undefined), sometimes f(a) ≠ limit, sometimes fully continuous
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L8 — Limit at Infinity of Rational Function
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question as x→+∞ or −∞ of a rational function — compare degrees to find the limit. Match this difficulty:
+
+EXAMPLE:
+lim as x→−∞ of [(−2x²+3x−4) / (3x²−2x−1)]
+A) −2/3   B) 0   C) 2/3   D) The limit does not exist
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: equal degrees (ratio of leading coefficients), lower degree numerator (answer = 0), higher degree (answer = ±∞)
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L9 — L'Hôpital's Rule: ∞/∞ Polynomial vs Exponential
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question as x→∞ of a polynomial divided by eˣ (or e^kx) — apply L'Hôpital's rule repeatedly until exponential dominates. Match this difficulty:
+
+EXAMPLE:
+lim as x→∞ of [(x³−1) / (eˣ+1)]
+A) 0   B) 1   C) 6   D) ∞
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: ∞ (student thinks polynomial wins), leading coefficient, 1
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L10 — L'Hôpital's Rule: 0/0 Polynomial
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question as x→a where both numerator and denominator equal 0 (0/0 form) — use L'Hôpital's rule or factoring. Match this difficulty:
+
+EXAMPLE:
+Using L'Hôpital's rule: lim as x→1 of [(x²+2x−3) / (x²+4x−5)]
+A) 2/3   B) 1   C) ∞   D) The limit does not exist
+Answer: A
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: raw 0/0 result, arithmetic error, ∞
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L11 — [GAP] Trig Limits: sin(x)/x = 1
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice trig limit question as x→0 requiring the identity lim sin(x)/x = 1 or lim (1−cosx)/x = 0. Match this difficulty:
+
+EXAMPLE:
+lim as x→0 of [sin(4x) / (7x)]
+A) 0   B) 4/7   C) 7/4   D) The limit does not exist
+Answer: B
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: sin(ax)/bx, sin(ax)/sin(bx), or (1−cosx)/x form
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L12 — [GAP] Piecewise / Absolute Value Limit
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question involving an absolute value or piecewise function — student checks left and right limits to determine if the two-sided limit exists. Match this difficulty:
+
+EXAMPLE:
+lim as x→2 of [|x−2| / (x−2)]
+A) 1   B) −1   C) 0   D) The limit does not exist
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: sometimes limit exists (left = right), sometimes DNE (jump)
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L13 — [GAP] Two-Sided Limit DNE from Graph Description
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question describing a graph with a jump or removable discontinuity and asking for the two-sided limit. Match this difficulty:
+
+EXAMPLE:
+f(x) approaches y = 3 from the left as x→5 and y = 7 from the right. f is undefined at x = 5. What is lim f(x) as x→5?
+A) 3   B) 5   C) 7   D) The limit does not exist
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Randomly vary: sometimes limit exists (left = right, removable hole), sometimes DNE (jump)
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L14 — [GAP] Squeeze Theorem
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice Squeeze Theorem question: g(x) is bounded between two functions with the same limit — find lim g(x). Match this difficulty:
+
+EXAMPLE:
+Suppose 3x ≤ g(x) ≤ x³+2 for all x near 1. What is lim g(x) as x→1?
+A) 1   B) 2   C) 3   D) The limit does not exist
+Answer: C
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: just one bound's value, 0, DNE
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L15 — [GAP] Limit at Infinity with Radical
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice limit question as x→±∞ of a square root of a polynomial divided by a linear expression — divide inside the radical by x². Match this difficulty:
+
+EXAMPLE:
+lim as x→+∞ of [√(4x²+1) / (x+3)]
+A) 0   B) 1   C) 2   D) 4
+Answer: C
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: square root of leading coefficient without dividing, 0, ∞, sign error for x→−∞
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
+
+★ ──────────────────────────────────────────────────────────── ★
+  L16 — [GAP] Three-Condition Definition of Continuity
+★ ──────────────────────────────────────────────────────────── ★
+
+You are a Calculus 1 tutor. Generate ONE multiple-choice question testing knowledge of all three continuity conditions (f(a) defined, limit exists, limit = f(a)) — ask which condition fails or which statement is necessary. Match this difficulty:
+
+EXAMPLE:
+Which is NOT necessarily true if f(x) is continuous at x = a?
+A) f(a) is defined   B) lim f(x) exists as x→a   C) lim f(x) = f(a) as x→a   D) f′(a) exists
+Answer: D
+
+Rules:
+- Everything happens inside the Verifying answer key block before anything is shown to the user. Inside the block, follow this exact order: (1) generate the question text; (2) solve the problem completely — the correct answer must come from your solution, never the reverse; (3) assign the correct answer a letter — for the first two questions of this session choose any letter A–D freely; from the third question onward, inside the verification box write 'Previous 2 answers: [X], [Y]' using the actual letters from the two most recent questions, then choose any letter A–D except if both X and Y are the same letter, in which case you must choose a different one; (4) generate 3 plausible but wrong distractors for the remaining letters. Never assign letters to all four choices at once — the correct answer must receive its letter first.
+- Wrong choices: reflect each individual continuity condition in isolation
+- VERIFICATION PROTOCOL: The hidden box must be the first thing in your response — nothing appears before it. Open <details><summary>Verifying answer key</summary>. Inside: follow the generation steps from rule 1 above, then confirm — verify the math from step 2 is correct, confirm which letter it matches, all other choices are numerically wrong, and all four choices are distinct. Close </details>. Then output only: the clean question text, the answer choices (A/B/C/D), and 'Which answer do you choose?' — nothing else before or between these. If verification failed: output '⚠️ Verification failed — type "try again" for a fresh question.' and stop — do NOT show any question text or answer choices. On 'try again': repeat the full process once. If that also fails, output '⚠️ Verification failed — type "try again" for a fresh question.' and stop.
+
